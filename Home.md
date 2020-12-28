@@ -1,4 +1,7 @@
-* I am going to launch an EC2 instance.
-* And then download Jupyter notebook and Spark 3.0 on the EC2 instance.
-* Then import Pyspark module using findspark and perform some spark analytics using Pyspark.
-* The idea is to perform some basic ML algorithms in Pyspark 
+* Used Python and Spark together to analyze Big Data.
+* Tried Spark's MLlib to create powerful Machine learning Models
+   1. Regressions.
+   2. Decision Tree
+   3. NLP 
+   4. K-means
+* Also implemented Spark streaming (Twitter Analysis)
